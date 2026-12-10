@@ -8,7 +8,7 @@ One sharp line: an exact BTC/USD closing price for tomorrow (Friday 11 December 
 
 ## The call
 
-BTC closes tomorrow at $50,240 as short-covering drives price through the $50,000 level ahead of Thursday's US CPI print.
+BTC closes tomorrow at $50,240 as a short-covering squeeze blasts price through $50,000 ahead of Thursday's US CPI print.
 
 ## Run it
 
