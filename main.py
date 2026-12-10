@@ -13,6 +13,8 @@ decisive break above $50k on short-covering into Thursday's US CPI
 print, not a drift sideways. No hedging, one number, one catalyst.
 """
 
+import os
+
 CALL = (
     "BTC closes tomorrow at $50,240 as a short-covering squeeze blasts "
     "price through $50,000 ahead of Thursday's US CPI print."
@@ -22,6 +24,11 @@ CALL = (
 def main() -> None:
     assert len(CALL) <= 160, f"call is {len(CALL)} chars, over the 160 limit"
     print(CALL)
+    # Also write the call to entry.txt so the judge can compare it.
+    outdir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(outdir, exist_ok=True)
+    with open(os.path.join(outdir, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write(CALL + "\n")
 
 
 if __name__ == "__main__":
